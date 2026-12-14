@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Hey there, I'm Freedom 👋
 
@@ -33,7 +33,7 @@
 ### 📌 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Guanli-source/pico"><img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/pin-pico.svg" align="top" alt="pico" /></a>
+  <a href="https://github.com/Guanli-source/pico"><img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/pin-pico.svg?v=2" align="top" alt="pico" /></a>
   <a href="https://github.com/Guanli-source/learn-claude-code"><img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/pin-learn-claude-code.svg" align="top" alt="learn-claude-code" /></a>
 </p>
 
@@ -41,7 +41,7 @@
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/stats.svg" height="180" alt="GitHub Stats" />
-  <img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/top-langs.svg" height="180" alt="Top Languages" />
+  <img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/top-langs.svg?v=2" height="180" alt="Top Languages" />
 </p>
 
 <p align="center"><sub>Stats cards are regenerated daily by GitHub Actions ⚙️</sub></p>

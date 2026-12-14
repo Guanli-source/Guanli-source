@@ -1,8 +1,8 @@
 
       <svg
         width="300"
-        height="115"
-        viewBox="0 0 300 115"
+        height="195"
+        viewBox="0 0 300 195"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -130,7 +130,7 @@
       
   
       <mask id="rect-mask">
-          <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
+          <rect x="0" y="0" width="250" height="195" fill="white" rx="5"/>
         </mask>
         
         <rect
@@ -139,7 +139,7 @@
           x="0"
           y="0"
           width="250"
-          height="8"
+          height="195"
           fill="#3572A5"
         />
       
