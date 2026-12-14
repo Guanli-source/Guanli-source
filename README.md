@@ -3,7 +3,7 @@
 # Hey there, I'm Freedom 👋
 
 <a href="https://github.com/Guanli-source">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Java+Backend+%C2%B7+AI+Agent+%C2%B7+Open+Source;CS+Graduate+Student+%F0%9F%8E%93;Building+Agents+from+0+to+1+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Java+Backend+%C2%B7+AI+Agent+%C2%B7+Open+Source;CS+Graduate+Student+%F0%9F%8E%93;Building+Agents+from+0+to+1+%F0%9F%A4%96" alt="Typing SVG" />
 </a>
 
 <p>
@@ -33,15 +33,15 @@
 ### 📌 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Guanli-source/pico"><img src="./profile/pin-pico.svg" align="top" alt="pico" /></a>
-  <a href="https://github.com/Guanli-source/learn-claude-code"><img src="./profile/pin-learn-claude-code.svg" align="top" alt="learn-claude-code" /></a>
+  <a href="https://github.com/Guanli-source/pico"><img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/pin-pico.svg" align="top" alt="pico" /></a>
+  <a href="https://github.com/Guanli-source/learn-claude-code"><img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/pin-learn-claude-code.svg" align="top" alt="learn-claude-code" /></a>
 </p>
 
 ### 📈 Stats
 
 <p align="center">
-  <img src="./profile/stats.svg" height="180" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
+  <img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/stats.svg" height="180" alt="GitHub Stats" />
+  <img src="https://cdn.jsdelivr.net/gh/Guanli-source/Guanli-source@main/profile/top-langs.svg" height="180" alt="Top Languages" />
 </p>
 
 <p align="center"><sub>Stats cards are regenerated daily by GitHub Actions ⚙️</sub></p>
