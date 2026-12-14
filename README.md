@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Hey there, I'm Freedom 👋
 
@@ -33,8 +33,8 @@
 ### 📌 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Guanli-source/pico"><img src="./profile/pin-pico.svg" alt="pico" /></a>
-  <a href="https://github.com/Guanli-source/learn-claude-code"><img src="./profile/pin-learn-claude-code.svg" alt="learn-claude-code" /></a>
+  <a href="https://github.com/Guanli-source/pico"><img src="./profile/pin-pico.svg" align="top" alt="pico" /></a>
+  <a href="https://github.com/Guanli-source/learn-claude-code"><img src="./profile/pin-learn-claude-code.svg" align="top" alt="learn-claude-code" /></a>
 </p>
 
 ### 📈 Stats
